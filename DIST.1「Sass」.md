@@ -13,7 +13,7 @@
 
 ## セッション
 
-* [Ustreamアーカイブ（冒頭の1～2分間は音量が小さいのでご注意ください）](http://www.ustream.tv/recorded/43804139)
+* [映像アーカイブ（冒頭の1～2分間は音量が小さいのでご注意ください）](https://www.youtube.com/watch?v=FJBjYCvyMo0)
 
 ### 「Sassをはじめよう！」世路庵 沖 良矢（50分）
 
