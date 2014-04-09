@@ -13,11 +13,11 @@
 
 ## セッション
 
-* Ustreamアーカイブ（準備中）
+* [映像アーカイブ](https://www.youtube.com/watch?v=AejXdLlqbZQ)
 
 ### 「Sass実践編＋Compass入門」世路庵 沖 良矢（50分）
 
-* 発表資料（準備中）
+* [発表資料](http://448.jp/blog/article/1465/)
 * [@448jp](https://twitter.com/448jp)
 
 ## KPTT
