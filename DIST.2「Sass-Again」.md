@@ -13,7 +13,7 @@
 
 ## セッション
 
-* [映像アーカイブ](https://www.youtube.com/watch?v=AejXdLlqbZQ)
+* [映像アーカイブ（冒頭の1～2分間は音量が小さいのでご注意ください）](https://www.youtube.com/watch?v=AejXdLlqbZQ)
 
 ### 「Sass実践編＋Compass入門」世路庵 沖 良矢（50分）
 
