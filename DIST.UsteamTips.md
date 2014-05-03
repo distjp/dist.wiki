@@ -1,16 +1,16 @@
 ![Ustream配信のテーブルの雰囲気](images/ustream_tips/image_20140503_150725_2.jpg)
 
-## 概要
+# 概要
 
 * DISTのUstream周りの情報を貯めていきます
 
-## Ustreamチャンネル
+# Ustreamチャンネル
 
 * [Ustreamチャンネル dist-ictco](http://www.ustream.tv/channel/dist-ictco)
 
-## 進行
+# 進行
 
-### 準備
+## 準備
 
 
 ![カメラ](images/ustream_tips/image_20140503_150725_3.jpg)
