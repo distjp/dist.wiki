@@ -12,10 +12,9 @@
 
 ## 準備
 
+### ICTCOの専任スタッフの方に映像切替を準備いただきます
 
-![カメラ](images/ustream_tips/image_20140503_150725_3.jpg)
-
-
+ICTCOの専任スタッフの方に映像切替を準備いただきます
 
 ![ICTCOの専任スタッフの方に映像切替を準備いただきます](images/ustream_tips/image_20140503_150725_7.jpg)
 
@@ -23,8 +22,16 @@
 
 映像切り替え確認ディスプレイを見ながらコンパクトライブスイッチャー AW-HS50Nというもので映像を切り替えます。
 
-![Ustreamの切り替え状態がディスプレイで分かる](images/ustream_tips/image_20140503_150725_8.jpg)
+Ustreamへの出力状態が状態がディスプレイで分かります。
+
+![Ustreamへの出力状態が状態がディスプレイで分かる](images/ustream_tips/image_20140503_150725_8.jpg)
+
+こちらのスイッチャー
+
 ![コンパクトライブスイッチャー AW-HS50N](images/ustream_tips/image_20140503_150725_9.jpg)
+
+![カメラ](images/ustream_tips/image_20140503_150725_3.jpg)
+
 ![映像切り替え確認ディスプレイ（準備完了）](images/ustream_tips/image_20140503_150725_10.jpg)
 
 
