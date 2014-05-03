@@ -23,6 +23,9 @@
 
 
 ![ICTCOの専任スタッフの方に映像切替を準備いただきます](images/ustream_tips/image_20140503_150725_7.jpg)
+
+### 切替
+
 ![Ustreamの切り替え状態がディスプレイで分かる](images/ustream_tips/image_20140503_150725_8.jpg)
 ![切替器](images/ustream_tips/image_20140503_150725_9.jpg)
 ![切り替え確認ディスプレイ（準備完了）](images/ustream_tips/image_20140503_150725_10.jpg)
