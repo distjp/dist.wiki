@@ -6,6 +6,8 @@
 
 * [Ustreamチャンネル dist-ictco](http://www.ustream.tv/channel/dist-ictco)
 
+## 進行
+
 ### 準備
 
 * ![プロジェクター](images/ustream_tips/image_20140503_150725_1.jpg)
