@@ -12,14 +12,9 @@
 
 ### 準備
 
-![プロジェクター](images/ustream_tips/image_20140503_150725_1.jpg)
-![ホワイトボードに情報を書く](images/ustream_tips/image_20140503_150725_5.jpg)
-![演者の人は正面のディスプレイでUstreamの配信状況がわかる](images/ustream_tips/image_20140503_150725_6.jpg)
-![演者の映像配信など集めるHDMI分配器](images/ustream_tips/image_20140503_150725_11.jpg)
-
 
 ![カメラ](images/ustream_tips/image_20140503_150725_3.jpg)
-![カメラ（サイド）](images/ustream_tips/image_20140503_150725_4.jpg)
+
 
 
 ![ICTCOの専任スタッフの方に映像切替を準備いただきます](images/ustream_tips/image_20140503_150725_7.jpg)
@@ -38,3 +33,13 @@
 ### 開催中
 
 ### 締め（終了10分前）
+
+----
+
+## ストック
+
+![プロジェクター](images/ustream_tips/image_20140503_150725_1.jpg)
+![ホワイトボードに情報を書く](images/ustream_tips/image_20140503_150725_5.jpg)
+![演者の人は正面のディスプレイでUstreamの配信状況がわかる](images/ustream_tips/image_20140503_150725_6.jpg)
+![演者の映像配信など集めるHDMI分配器](images/ustream_tips/image_20140503_150725_11.jpg)
+![カメラ（サイド）](images/ustream_tips/image_20140503_150725_4.jpg)
