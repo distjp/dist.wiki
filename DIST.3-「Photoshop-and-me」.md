@@ -11,7 +11,7 @@
 * 31人懇親会
 * 8人二次会（会場外）
 
-### 「それでもPhotoshopを選ぶ？ 設計をラクにするデザインワークフローとは」イシジマ ミキ（30分）
+## 「それでもPhotoshopを選ぶ？ 設計をラクにするデザインワークフローとは」イシジマ ミキ（30分）
 
 * [発表資料](http://blog.mikiishijima.com/dist3-photoshopandme/)
 * [@woopsdez](https://twitter.com/woopsdez)
