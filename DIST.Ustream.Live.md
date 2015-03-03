@@ -4,6 +4,8 @@ ICTCOのUstreamのライブ設定をする必要が出てきたのでメモ
 
 2015/3現在はまだ配線が繋がっているのでそこに関しては心配ない。
 
+![image_20150303_153407_1.png](images/ustream_live_tips/image_20150303_153407_1.png)
+
 # 手順
 
 ## レコーダーの電源をつける
@@ -13,8 +15,6 @@ ICTCOのUstreamのライブ設定をする必要が出てきたのでメモ
 ![image_20150303_144525_1.png](images/ustream_live_tips/image_20150303_144525_1.png)
 
 ## ミキサーが動くか確認
-
-![](images/ustream_live_tips/)
 
 ![image_20150303_145514_1.png](images/ustream_live_tips/image_20150303_145514_1.png)
 
