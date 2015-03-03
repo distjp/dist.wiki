@@ -53,7 +53,7 @@ DISTのストリーム情報をUstream管理画面より　ライブ配信設定
 
 表示されたら「ストリーム」と「録画」を押します。
 
-![image_20150303_150345_8.png](images/ustream_live_tips/image_20150303_150345_8.png)
+![image_20150303_152441_12.png](images/ustream_live_tips/image_20150303_152441_12.png)
 
 # ライブ配信をURLで確認して完了！
 
