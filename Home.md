@@ -2,6 +2,7 @@ Welcome to the dist wiki!
 
 ## 活動記録
 
+* [[DIST.7 「一歩差がつくWebデザインテクニック」]]
 * [[DIST.6 「ケーススタディから学ぶGit」]]
 * [[DIST.5 「Way of Working」]]
 * [[DIST.4 「Life is Short」]]
