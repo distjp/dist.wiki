@@ -19,6 +19,6 @@
 
 # その他
 
-* HDMI切替器（SANWA SUPPLY VGA-HDSP4K） x 3
+* HDMI切替器（SANWA SUPPLY [VGA-HDSP4K](http://www.sanwa.co.jp/product/syohin.asp?code=VGA-HDSP4K)） x 3
 
 ![HDMI切替器](images/ictco/IMG_20150811_141816.jpg)
