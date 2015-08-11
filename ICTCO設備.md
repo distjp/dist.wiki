@@ -16,3 +16,9 @@
 * ピンマイク x 1
 * ワイヤードマイク x 1
 * マイクスタンド x 1
+
+# その他
+
+* HDMI切替器（SANWA SUPPLY VGA-HDSP4K） x 3
+
+![HDMI切替器](images/ictco/IMG_20150811_141816.jpg)
