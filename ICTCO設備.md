@@ -17,6 +17,11 @@
 * ピンマイク x 1
 * マイクスタンド x 1
 
+# 防音ブース
+
+使用料：4H 10,000円（税別）
+エンジニア依頼（機材持ち込み含む）：4H 20,000円（税別）
+
 # その他
 
 * HDMI切替器（SANWA SUPPLY [VGA-HDSP4K](http://www.sanwa.co.jp/product/syohin.asp?code=VGA-HDSP4K)） x 3
