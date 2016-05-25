@@ -2,6 +2,7 @@ Welcome to the dist wiki!
 
 ## 活動記録
 
+* [[DIST.11 「プロトタイピング」]]
 * [[DIST.10 「デザインとJavaScript」]]
 * [[DIST.9 「チームを成功に導くヒントとアイデア」]]
 * [[DIST.8 「Web制作者のための会計術」]]
