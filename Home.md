@@ -2,6 +2,7 @@ Welcome to the dist wiki!
 
 ## 活動記録
 
+* [[DIST.16 「esa meetup in Tokyo〜情報共有Night」]]
 * [[DIST.15 「アニメーションで差を付ける演出とデザイン」]]
 * [[DIST.14 「事例で見るVue.jsとJavaScript LT」]]
 * [[DIST.13 「トクするCSS」]]
