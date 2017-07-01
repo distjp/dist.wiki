@@ -16,7 +16,7 @@
 | スピーカー | 6 |
 | 計 | 151 |
 
-- 二次会：(TODO)人（[BARU&DINING 笑笑 東中野駅前店](https://tabelog.com/tokyo/A1319/A131901/13164513/)）
+- 二次会：65名（[BARU&DINING 笑笑 東中野駅前店](https://tabelog.com/tokyo/A1319/A131901/13164513/)）
 
 ## KPTT
 
