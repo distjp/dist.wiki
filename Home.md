@@ -1,6 +1,7 @@
 Welcome to the dist wiki!
 
 ## 活動記録
+* [[DIST.18 「Sketch時代のWebデザインワークフロー」]]
 * [[DIST.17 「Webデザインの現場のための効率化術」]]
 * [[DIST.16 「esa meetup in Tokyo〜情報共有Night」]]
 * [[DIST.15 「アニメーションで差を付ける演出とデザイン」]]
