@@ -1,6 +1,7 @@
 Welcome to the dist wiki!
 
 ## 活動記録
+* [[DIST.24 「Re: Adobe MAX Japan 2018」]]
 * [[DIST.23 「マークアップを止めるな！」]]
 * [[DIST.22 「ゲームから学ぶUI/UX」]]
 * [[DIST.21 「クリエイティブコーディングで生み出すWebデザインの世界観」]]
