@@ -1,6 +1,7 @@
 Welcome to the dist wiki!
 
 ## 活動記録
+* [[DIST.26 「Webサービスの個性を支えるデザイン」]]
 * [[DIST.25 Reloaded 「管理画面から考えるUX」]]
 * [[DIST.25 「管理画面から考えるUX」]]
 * [[DIST.24 「Re: Adobe MAX Japan 2018」]]
