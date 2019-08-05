@@ -1,3 +1,4 @@
+- [[DIST.27 「ゲームから学ぶUI/UX Ⅱ」]]
 - [[INSIDE DIST #1～5]]
 - [[DIST.26 「Webサービスの個性を支えるデザイン」]]
 - [[DIST.25 Reloaded 「管理画面から考えるUX」]]
