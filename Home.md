@@ -1,6 +1,7 @@
 Welcome to the dist wiki!
 
 ## 活動記録
+- [[DIST.28 「モダンWebデザインワークフロー2019」]]
 - [[DIST.27 「ゲームから学ぶUI/UX Ⅱ」]]
 - [[INSIDE DIST #1～5]]
 - [[DIST.26 「Webサービスの個性を支えるデザイン」]]
