@@ -1,6 +1,7 @@
 Welcome to the dist wiki!
 
 ## 活動記録
+- [[DIST.30 「一歩差がつくCSSテクニック」]]
 - [[DIST.29 「WebデザイナーにもわかるPaaS超入門」]]
 - [[DIST.28 「モダンWebデザインワークフロー2019」]]
 - [[DIST.27 「ゲームから学ぶUI/UX Ⅱ」]]
