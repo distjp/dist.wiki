@@ -2,6 +2,7 @@ Welcome to the dist wiki!
 
 ## 活動記録
 - [[DIST.32 「JetBrainsな夜」]]
+- INSIDE DIST #6（収支なし）
 - [[DIST.31 「DIST 6周年記念イベント」]]
 - [[DIST.30 「一歩差がつくCSSテクニック」]]
 - [[DIST.29 「WebデザイナーにもわかるPaaS超入門」]]
