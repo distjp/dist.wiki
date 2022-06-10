@@ -1,6 +1,7 @@
 Welcome to the dist wiki!
 
 ## 活動記録
+- [[DIST.35-「今から始めるFigma超入門」]]
 - [[DIST.32 「JetBrainsな夜」]]
 - INSIDE DIST #6（収支なし）
 - [[DIST.31 「DIST 6周年記念イベント」]]
