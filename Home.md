@@ -1,6 +1,7 @@
 Welcome to the dist wiki!
 
 ## 活動記録
+- [[IST.37 「マークアップな夜」]]
 - [[DIST.36 「ゲームから学ぶUI UX Ⅴ Revenge」]]
 - [[DIST.35-「今から始めるFigma超入門」]]
 - [[DIST.32 「JetBrainsな夜」]]
