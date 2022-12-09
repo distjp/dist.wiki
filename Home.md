@@ -1,6 +1,7 @@
 Welcome to the dist wiki!
 
 ## 活動記録
+- [[DIST.38 「CSSな夜」]]
 - [[DIST.37 「マークアップな夜」]]
 - [[DIST.36 「ゲームから学ぶUI UX Ⅴ Revenge」]]
 - [[DIST.35-「今から始めるFigma超入門」]]
