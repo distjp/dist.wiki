@@ -1,5 +1,7 @@
 - [[DIST.38 「CSSな夜」]]
 - [[DIST.37 「マークアップな夜」]]
+- [[DIST.36 「ゲームから学ぶUI UX Ⅴ Revenge」]]
+- [[DIST.35 「今から始めるFigma超入門」]]
 - [[DIST.32 「JetBrainsな夜」]]
 - [[DIST.31 「DIST 6周年記念イベント」]]
 - [[DIST.30 「一歩差がつくCSSテクニック」]]
