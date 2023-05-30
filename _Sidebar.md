@@ -1,3 +1,4 @@
+- [[DIST.39 「みんなのFigma」]]
 - [[DIST.38 「CSSな夜」]]
 - [[DIST.37 「マークアップな夜」]]
 - [[DIST.36 「ゲームから学ぶUI UX Ⅴ Revenge」]]
