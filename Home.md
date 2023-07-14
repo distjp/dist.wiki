@@ -1,7 +1,7 @@
 Welcome to the dist wiki!
 
 ## 活動記録
-- [[DIST.40「Jamstackの実際とミライ」]]
+- [[DIST.40 「Jamstackの実際とミライ」]]
 - [[DIST.39 「みんなのFigma」]]
 - [[DIST.38 「CSSな夜」]]
 - [[DIST.37 「マークアップな夜」]]
