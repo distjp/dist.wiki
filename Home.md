@@ -1,6 +1,7 @@
 Welcome to the dist wiki!
 
 ## 活動記録
+- [[DIST.41 「ゲームから学ぶUI/UX 2023」]]
 - [[DIST.40 「Jamstackの実際とミライ」]]
 - [[DIST.39 「みんなのFigma」]]
 - [[DIST.38 「CSSな夜」]]
