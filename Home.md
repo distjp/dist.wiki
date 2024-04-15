@@ -1,6 +1,7 @@
 Welcome to the dist wiki!
 
 ## 活動記録
+- [[DIST.43 「Web制作の現場のためのAI活用術」]]
 - [[DIST.42 「クリエイティブコーディングで生み出すWebデザインの世界観」]]
 - [[DIST.41 「ゲームから学ぶUI/UX 2023」]]
 - [[DIST.40 「Jamstackの実際とミライ」]]
