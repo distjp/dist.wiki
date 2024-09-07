@@ -1,8 +1,8 @@
 ## 概要
 
-- 日時： 2024/8/9（金） 19:00〜21:00
-- 場所： [中野セントラルパークカンファレンス ルーム1](http://www.nakano-centralpark.jp/conference/)
-- 申し込み： [connpass](https://dist.connpass.com/event/324180/)
+- 日時： 2024/9/6（金） 19:00〜21:00
+- 場所： [Red Bull Gaming Sphere Tokyo](https://www.redbull.com/jp-ja/projects/red-bull-gaming-sphere-tokyo/)
+- 申し込み： [connpass](https://dist.connpass.com/event/326206/)
 
 ## 参加者
 
