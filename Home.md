@@ -1,6 +1,7 @@
 Welcome to the dist wiki!
 
 ## 活動記録
+- [[DIST.54 「アニメーションの良さは何で決まるのか？」]]
 - [[DIST.53 「スライドデザイン道場」]]
 - [[DIST.52 「今から始めるClaude Code超入門」]]
 - [[DIST.51 「モダンWebデザインワークフロー」]]
